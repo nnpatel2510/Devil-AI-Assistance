@@ -1,0 +1,12 @@
+DEVIL is installed on this computer.
+
+To start it, double-click the "DEVIL Assistant" icon on your desktop. You do not need to open VS Code.
+
+First launch
+1. Open Google AI Studio at https://aistudio.google.com/apikey and sign in with your Google account.
+2. Create or copy a Gemini API key from the API keys page.
+3. Paste that key into DEVIL's setup screen and save it.
+
+A Gemini API key is a private code that lets DEVIL send your requests to Google's Gemini AI service. Treat it like a password: do not share it or post it online. Google sets usage limits and may require billing for some usage; check the current AI Studio terms and usage page.
+
+DEVIL keeps its key in this installation's config folder. The original source folder and VS Code are not needed to launch the installed copy.
