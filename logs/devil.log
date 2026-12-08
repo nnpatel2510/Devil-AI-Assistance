@@ -1,0 +1,255 @@
+[Actions] Action loaded: browser_control (browser_control.py)
+[Actions] Action loaded: code_helper (code_helper.py)
+[Actions] Action loaded: computer_control (computer_control.py)
+[Actions] Action loaded: computer_settings (computer_settings.py)
+[Actions] Action loaded: desktop_control (desktop.py)
+[Actions] Action loaded: dev_agent (dev_agent.py)
+[Actions] Action loaded: file_controller (file_controller.py)
+[Actions] Action loaded: file_processor (file_processor.py)
+[Actions] Action loaded: flight_finder (flight_finder.py)
+[Actions] Action loaded: game_updater (game_updater.py)
+[Actions] Action loaded: install_app (install_app.py)
+[Actions] Action loaded: open_app (open_app.py)
+[Actions] Action loaded: reminder (reminder.py)
+[Actions] Action loaded: send_message (send_message.py)
+[Actions] Action loaded: video_player (video_player.py)
+[Actions] Action loaded: weather_report (weather_report.py)
+[Actions] Action loaded: web_search (web_search.py)
+[Actions] Action loaded: youtube_video (youtube_video.py)
+[Actions] Action discovery complete: 18 active.
+[Plugins] Plugin discovery complete: 0 active, 0 rejected, 0 total.
+[DEVIL] Connecting...
+[DEVIL] Live model: models/gemini-3.1-flash-live-preview
+[Dashboard] Plain HTTP on your local network. Commands are not encrypted; the pairing key still gates access.
+[Dashboard] For HTTPS set "dashboard_https": true in config/api_keys.json (your phone will ask you to trust the certificate once).
+[Dashboard] http://10.41.37.151:8000
+[Dashboard] Press 'Remote Control' in JARVIS UI to get the QR code.
+[Audio] input: using directsound (2 devices)
+[DEVIL] Connected.
+[DEVIL] 🎤 Mic started
+[DEVIL] 🎤 Mic stream open
+[DEVIL] 👂 Recv started
+[DEVIL] 🔊 Play started
+[DEVIL] 🔊 Output latency 213 ms → echo tail 463 ms
+[DEVIL] Briefing phase 1 (greeting) sent.
+[DEVIL] 🔗 Session resumption armed
+[Audio] output: host API reports success but moves no audio (0 ms for 600 ms) — skipping it
+[WebSearch] DDG news exceeded 5s — moving on
+[Audio] output: using mme (2 devices)
+[Audio] 2 input / 2 output devices found
+[Gemini] gemini-2.5-flash: unavailable to this key — set aside
+[Gemini] gemini-3.5-flash: out of quota — skipping it for 5 minutes
+[Gemini] gemini-2.5-flash-lite: unavailable to this key — set aside
+[Gemini] gemini-flash-latest: out of quota — skipping it for 5 minutes
+[WebSearch] ⚠️ Gemini news failed (every Gemini model on the ladder failed) — using DDG instead
+[DEVIL] Briefing phase 2 (news) sent.
+[Video] playback unavailable (DLL load failed while importing QtMultimediaWidgets: An Application Control policy has blocked this file.) — the HUD will not show video.
+[Video] playback unavailable (DLL load failed while importing QtMultimediaWidgets: An Application Control policy has blocked this file.) — the HUD will not show video.
+[Actions] Action loaded: browser_control (browser_control.py)
+[Actions] Action loaded: code_helper (code_helper.py)
+[Actions] Action loaded: computer_control (computer_control.py)
+[Actions] Action loaded: computer_settings (computer_settings.py)
+[Actions] Action loaded: desktop_control (desktop.py)
+[Actions] Action loaded: dev_agent (dev_agent.py)
+[Actions] Action loaded: file_controller (file_controller.py)
+[Actions] Action loaded: file_processor (file_processor.py)
+[Actions] Action loaded: flight_finder (flight_finder.py)
+[Actions] Action loaded: game_updater (game_updater.py)
+[Actions] Action loaded: install_app (install_app.py)
+[Actions] Action loaded: open_app (open_app.py)
+[Actions] Action loaded: reminder (reminder.py)
+[Actions] Action loaded: send_message (send_message.py)
+[Actions] Action loaded: video_player (video_player.py)
+[Actions] Action loaded: weather_report (weather_report.py)
+[Actions] Action loaded: web_search (web_search.py)
+[Actions] Action loaded: youtube_video (youtube_video.py)
+[Actions] Action discovery complete: 18 active.
+[Plugins] Plugin discovery complete: 0 active, 0 rejected, 0 total.
+[Video] playback unavailable (DLL load failed while importing QtMultimediaWidgets: An Application Control policy has blocked this file.) — the HUD will not show video.
+[Actions] Action loaded: browser_control (browser_control.py)
+[Actions] Action loaded: code_helper (code_helper.py)
+[Actions] Action loaded: computer_control (computer_control.py)
+[Actions] Action loaded: computer_settings (computer_settings.py)
+[Actions] Action loaded: desktop_control (desktop.py)
+[Actions] Action loaded: dev_agent (dev_agent.py)
+[Actions] Action loaded: file_controller (file_controller.py)
+[Actions] Action loaded: file_processor (file_processor.py)
+[Actions] Action loaded: flight_finder (flight_finder.py)
+[Actions] Action loaded: game_updater (game_updater.py)
+[Actions] Action loaded: install_app (install_app.py)
+[Actions] Action loaded: open_app (open_app.py)
+[Actions] Action loaded: reminder (reminder.py)
+[Actions] Action loaded: send_message (send_message.py)
+[Actions] Action loaded: video_player (video_player.py)
+[Actions] Action loaded: weather_report (weather_report.py)
+[Actions] Action loaded: web_search (web_search.py)
+[Actions] Action loaded: youtube_video (youtube_video.py)
+[Actions] Action discovery complete: 18 active.
+[Plugins] Plugin discovery complete: 0 active, 0 rejected, 0 total.
+[BLUE] Connecting...
+[BLUE] Live model: models/gemini-3.1-flash-live-preview
+[Dashboard] Plain HTTP on your local network. Commands are not encrypted; the pairing key still gates access.
+[Dashboard] For HTTPS set "dashboard_https": true in config/api_keys.json (your phone will ask you to trust the certificate once).
+[Dashboard] http://10.250.28.94:8000
+[Dashboard] Press 'Remote Control' in Blue UI to get the QR code.
+[Audio] input: using directsound (1 devices)
+[BLUE] Connected.
+[BLUE] 🎤 Mic started
+[Audio] output: host API reports success but moves no audio (0 ms for 600 ms) — skipping it
+[BLUE] 🎤 Mic stream open
+[BLUE] 👂 Recv started
+[BLUE] 🔊 Play started
+[BLUE] 🔊 Output latency 213 ms → echo tail 463 ms
+[BLUE] Briefing phase 1 (greeting) sent.
+[Audio] output: using mme (1 devices)
+[Audio] 1 input / 1 output devices found
+[BLUE] 🔗 Session resumption armed
+[BLUE] Briefing phase 2 (news) sent.
+[BLUE] ❌ Recv: 1008 None. Session closed due to client inactivity.
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\live.py", line 626, in _receive
+    raw_response = await self._ws.recv(decode=False)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\websockets\asyncio\connection.py", line 323, in recv
+    raise self.close_exc
+websockets.exceptions.ConnectionClosedError: received 1008 (policy violation) Session closed due to client inactivity.; then sent 1008 (policy violation) Session closed due to client inactivity.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\Codex\Apps\DEVIL\main.py", line 1902, in _receive_audio
+    async for response in self.session.receive():
+  File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\live.py", line 545, in receive
+    while result := await self._receive():
+                    ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\live.py", line 636, in _receive
+    errors.APIError.raise_error(code, reason, None)
+  File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\errors.py", line 220, in raise_error
+    raise cls(status_code, response_json, response)
+google.genai.errors.APIError: 1008 None. Session closed due to client inactivity.
+[BLUE] Error (ExceptionGroup): unhandled errors in a TaskGroup (1 sub-exception)
+  + Exception Group Traceback (most recent call last):
+  |   File "C:\Users\Admin\Documents\Codex\Apps\DEVIL\main.py", line 2773, in run
+  |     asyncio.TaskGroup() as tg,
+  |     ^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1110-973-0_26.1110.973.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\asyncio\taskgroups.py", line 71, in __aexit__
+  |     return await self._aexit(et, exc)
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |   File "C:\Program Files\WindowsApps\OpenAI.CodexPrimaryRuntime.v26-1110-973-0_26.1110.973.0_x64__3k8sg7r9htsxt\dependencies\python\Lib\asyncio\taskgroups.py", line 164, in _aexit
+  |     raise BaseExceptionGroup(
+  | ExceptionGroup: unhandled errors in a TaskGroup (1 sub-exception)
+  +-+---------------- 1 ----------------
+    | Traceback (most recent call last):
+    |   File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\live.py", line 626, in _receive
+    |     raw_response = await self._ws.recv(decode=False)
+    |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\websockets\asyncio\connection.py", line 323, in recv
+    |     raise self.close_exc
+    | websockets.exceptions.ConnectionClosedError: received 1008 (policy violation) Session closed due to client inactivity.; then sent 1008 (policy violation) Session closed due to client inactivity.
+    | 
+    | During handling of the above exception, another exception occurred:
+    | 
+    | Traceback (most recent call last):
+    |   File "C:\Users\Admin\Documents\Codex\Apps\DEVIL\main.py", line 1902, in _receive_audio
+    |     async for response in self.session.receive():
+    |   File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\live.py", line 545, in receive
+    |     while result := await self._receive():
+    |                     ^^^^^^^^^^^^^^^^^^^^^
+    |   File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\live.py", line 636, in _receive
+    |     errors.APIError.raise_error(code, reason, None)
+    |   File "C:\Users\Admin\Documents\Codex\.venvs\devil-validation\Lib\site-packages\google\genai\errors.py", line 220, in raise_error
+    |     raise cls(status_code, response_json, response)
+    | google.genai.errors.APIError: 1008 None. Session closed due to client inactivity.
+    +------------------------------------
+[BLUE] Reconnecting in 3s...
+[BLUE] Connecting...
+[BLUE] Live model: models/gemini-3.1-flash-live-preview
+[BLUE] Connected.
+[BLUE] 🎤 Mic started
+[BLUE] 🎤 Mic stream open
+[BLUE] 👂 Recv started
+[BLUE] 🔊 Play started
+[BLUE] 🔊 Output latency 213 ms → echo tail 463 ms
+[BLUE] Voluntary reconnect requested.
+[BLUE] Connecting...
+[BLUE] Live model: models/gemini-3.1-flash-live-preview
+[BLUE] Connected.
+[BLUE] 🎤 Mic started
+[BLUE] 🎤 Mic stream open
+[BLUE] 👂 Recv started
+[BLUE] 🔊 Play started
+[BLUE] 🔊 Output latency 213 ms → echo tail 463 ms
+[Memory] 📝 Session saved (2026-11-13): The user was greeted by the system, which provided news abou…
+[BLUE] 🔗 Session resumption armed
+[BLUE] 📞 screen_process
+[BLUE] 🔧 screen_process  {'angle': 'screen', 'text': 'User is showing me my own avatar face on their screen; please describe it and give my personal opinion on it as BLUE looking in a mirror.'}
+[Vision] 🖥️  Screen: 118,179 bytes
+[BLUE] 📤 screen_process (266 ms) → [VISION_ACTIVE] Screen captured and attached to this same exchange. Do not ackno
+[Vision] 📤 118,179 bytes (angle=screen) → main session
+[BLUE] 📞 browser_control
+[BLUE] 🔧 browser_control  {'action': 'open_app', 'url': 'https://chatgpt.com'}
+[Registry] New session: edge
+[Browser] Unknown browser action: 'open_app'
+[Browser] Unknown browser action: 'open_app'
+[BLUE] 📤 browser_control (7891 ms) → Unknown browser action: 'open_app'
+[BLUE] 📞 browser_control
+[BLUE] 🔧 browser_control  {'action': 'go_to', 'url': 'https://chatgpt.com'}
+[Browser] ✅ Real profile found for edge: C:\Users\Admin\AppData\Local\Microsoft\Edge\User Data
+[Browser] edge is already running (6 processes) — its profile is locked, so the separate automation profile will be used.
+[Browser] Retrying with JARVIS profile: C:\Users\Admin\.jarvis_profiles\edge
+[Browser] ✅ Launched [edge/msedge] with JARVIS profile (sign-ins persist across sessions)
+[Browser] status=unverified action=browser_control opened=https://chatgpt.com/ profile=sep
+[Browser] status=unverified action=browser_control opened=https://chatgpt.com/ profile=sep
+[BLUE] 📤 browser_control (4984 ms) → status=unverified action=browser_control opened=https://chatgpt.com/ profile=sep
+[Video] playback unavailable (DLL load failed while importing QtMultimediaWidgets: An Application Control policy has blocked this file.) — the HUD will not show video.
+[Actions] Action loaded: browser_control (browser_control.py)
+[Actions] Action loaded: code_helper (code_helper.py)
+[Actions] Action loaded: computer_control (computer_control.py)
+[Actions] Action loaded: computer_settings (computer_settings.py)
+[Actions] Action loaded: desktop_control (desktop.py)
+[Actions] Action loaded: dev_agent (dev_agent.py)
+[Actions] Action loaded: file_controller (file_controller.py)
+[Actions] Action loaded: file_processor (file_processor.py)
+[Actions] Action loaded: flight_finder (flight_finder.py)
+[Actions] Action loaded: game_updater (game_updater.py)
+[Actions] Action loaded: install_app (install_app.py)
+[Actions] Action loaded: open_app (open_app.py)
+[Actions] Action loaded: reminder (reminder.py)
+[Actions] Action loaded: send_message (send_message.py)
+[Actions] Action loaded: video_player (video_player.py)
+[Actions] Action loaded: weather_report (weather_report.py)
+[Actions] Action loaded: web_search (web_search.py)
+[Actions] Action loaded: youtube_video (youtube_video.py)
+[Actions] Action discovery complete: 18 active.
+[Plugins] Plugin discovery complete: 0 active, 0 rejected, 0 total.
+[BLUE] Connecting...
+[BLUE] Live model: models/gemini-3.1-flash-live-preview
+[Dashboard] Plain HTTP on your local network. Commands are not encrypted; the pairing key still gates access.
+[Dashboard] For HTTPS set "dashboard_https": true in config/api_keys.json (your phone will ask you to trust the certificate once).
+[Dashboard] http://10.250.28.94:8000
+[Dashboard] Press 'Remote Control' in Blue UI to get the QR code.
+[Audio] input: using directsound (1 devices)
+[BLUE] Connected.
+[BLUE] 🎤 Mic started
+[BLUE] 🎤 Mic stream open
+[BLUE] 👂 Recv started
+[BLUE] 🔊 Play started
+[BLUE] 🔊 Output latency 213 ms → echo tail 463 ms
+[BLUE] Briefing phase 1 (greeting) sent.
+[Audio] output: host API reports success but moves no audio (0 ms for 600 ms) — skipping it
+[Audio] output: using mme (1 devices)
+[Audio] 1 input / 1 output devices found
+[BLUE] 🔗 Session resumption armed
+[BLUE] Briefing phase 2 (news) sent.
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\Codex\Apps\DEVIL\launch_devil.pyw", line 22, in main
+    from main import main as run_app
+ModuleNotFoundError: No module named 'main'
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\Codex\Apps\DEVIL\launch_devil.pyw", line 22, in main
+    from main import main as run_app
+ModuleNotFoundError: No module named 'main'
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\Codex\Apps\DEVIL\launch_devil.pyw", line 22, in main
+    from main import main as run_app
+ModuleNotFoundError: No module named 'main'
